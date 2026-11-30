@@ -143,6 +143,31 @@ export function isNewRelease(release: ReleaseConfig): boolean | undefined {
 
 export const releases: ReleaseConfig[] = [
   {
+    slug: "129/amour-propre-art-fact-another-way-rain-in-the-south",
+    artist: "Amour Propre, Art Fact",
+    title: "Another Way (Rain In The South)",
+    releaseType: "Single",
+    artworkUrl: "/artworks/amour-propre-art-fact-another-way-rain-in-the-south.jpg",
+    ogTitle: "Amour Propre, Art Fact - Another Way (Rain In The South)",
+    ogDescription: "Listen to Another Way (Rain In The South) by Amour Propre, Art Fact, out now on all platforms.",
+    dsps: [
+      {
+        name: "Spotify",
+        logo: "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/spotify.svg",
+        url: "https://open.spotify.com/intl-fr/track/2sbABhzcWfV7BKwbe9d5hx?utm_source=fanlinkhub&utm_medium=referral&utm_campaign=129/amour-propre-art-fact-another-way-rain-in-the-south&utm_content=spotify",
+      },
+      {
+        name: "Apple Music",
+        logo: "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/applemusic.svg",
+        url: "https://geo.music.apple.com/album/another-way-rain-in-the-south/6771422333?i=6771422344&utm_source=fanlinkhub&utm_medium=referral&utm_campaign=129/amour-propre-art-fact-another-way-rain-in-the-south&utm_content=apple_music",
+      },
+    ],
+    genrePrimary: "indie_dance",
+    label: "129",
+    releaseDate: "2026-11-20",
+    trackLanguage: "en",
+  },
+  {
     slug: "cr2/kolsch-alex-kennon-superburro",
     artist: "Kölsch, Alex Kennon",
     title: "Superburro",
