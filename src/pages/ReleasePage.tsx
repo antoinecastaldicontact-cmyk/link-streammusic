@@ -16,6 +16,7 @@ const ReleasePage = ({ release }: ReleasePageProps) => {
 
   const buildMetadata = (extra: Partial<TrackEventData> = {}): TrackEventData => ({
     content_name: release.title,
+    content_ids: [release.slug],
     artist_name: release.artist,
     release_type: release.releaseType,
     genre_primary: release.genrePrimary,
