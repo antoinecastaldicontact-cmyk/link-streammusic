@@ -162,18 +162,6 @@ export const releases: ReleaseConfig[] = [
         logo: "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/applemusic.svg",
         url: "https://geo.music.apple.com/album/madan/6831397276?i=6831397277&utm_source=fanlinkhub&utm_medium=referral&utm_campaign=129/solto-salif-keita-danny-roma-x-manrix-madan&utm_content=apple_music",
       },
-      {
-        name: "Deezer",
-        logo: "/icons/deezer.webp",
-        url: "https://www.deezer.com/fr/album/1151223261?utm_source=fanlinkhub&utm_medium=referral&utm_campaign=129/solto-salif-keita-danny-roma-x-manrix-madan&utm_content=deezer",
-        countries: ["FR"],
-      },
-      {
-        name: "Amazon Music",
-        logo: "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/amazonmusic.svg",
-        url: "https://music.amazon.com/albums/B0HRJ35VQP?utm_source=fanlinkhub&utm_medium=referral&utm_campaign=129/solto-salif-keita-danny-roma-x-manrix-madan&utm_content=amazon_music",
-        excludeCountries: [...EUROPE_COUNTRIES],
-      },
     ],
     genrePrimary: "afro_house",
     label: "Universal Music France",
