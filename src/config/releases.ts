@@ -143,6 +143,44 @@ export function isNewRelease(release: ReleaseConfig): boolean | undefined {
 
 export const releases: ReleaseConfig[] = [
   {
+    slug: "129/solto-salif-keita-danny-roma-x-manrix-madan",
+    artist: "SOLTO, Salif Keita, Danny Roma x Manrix",
+    title: "Madan",
+    releaseType: "Single",
+    artworkUrl: "/artworks/solto-salif-keita-danny-roma-x-manrix-madan.jpg",
+    ogTitle: "SOLTO, Salif Keita, Danny Roma x Manrix - Madan",
+    ogDescription:
+      "Listen to Madan by SOLTO, Salif Keita, Danny Roma x Manrix, out now on all platforms.",
+    dsps: [
+      {
+        name: "Spotify",
+        logo: "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/spotify.svg",
+        url: "https://open.spotify.com/track/1V3YaQpsiiGem2MvEdy32C?utm_source=fanlinkhub&utm_medium=referral&utm_campaign=129/solto-salif-keita-danny-roma-x-manrix-madan&utm_content=spotify",
+      },
+      {
+        name: "Apple Music",
+        logo: "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/applemusic.svg",
+        url: "https://geo.music.apple.com/album/madan/6831397276?i=6831397277&utm_source=fanlinkhub&utm_medium=referral&utm_campaign=129/solto-salif-keita-danny-roma-x-manrix-madan&utm_content=apple_music",
+      },
+      {
+        name: "Deezer",
+        logo: "/icons/deezer.webp",
+        url: "https://www.deezer.com/fr/album/1151223261?utm_source=fanlinkhub&utm_medium=referral&utm_campaign=129/solto-salif-keita-danny-roma-x-manrix-madan&utm_content=deezer",
+        countries: ["FR"],
+      },
+      {
+        name: "Amazon Music",
+        logo: "https://cdn.jsdelivr.net/npm/simple-icons@14/icons/amazonmusic.svg",
+        url: "https://music.amazon.com/albums/B0HRJ35VQP?utm_source=fanlinkhub&utm_medium=referral&utm_campaign=129/solto-salif-keita-danny-roma-x-manrix-madan&utm_content=amazon_music",
+        excludeCountries: [...EUROPE_COUNTRIES],
+      },
+    ],
+    genrePrimary: "afro_house",
+    label: "Universal Music France",
+    releaseDate: "2026-11-27",
+    trackLanguage: "instrumental",
+  },
+  {
     slug: "129/amour-propre-art-fact-another-way-rain-in-the-south",
     artist: "Amour Propre, Art Fact",
     title: "Another Way (Rain In The South)",
